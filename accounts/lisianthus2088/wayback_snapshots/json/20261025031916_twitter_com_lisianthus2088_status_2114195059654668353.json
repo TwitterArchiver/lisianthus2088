@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2113805378437705953",
+    "created_at": "2026-10-25T03:19:16.000Z",
+    "display_text_range": [
+      11,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T04:19:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114195059654668353"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "722248615716978688",
+          "start": 0,
+          "username": "Kong_Hank"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114195059654668353",
+    "in_reply_to_user_id": "722248615716978688",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113805378437705953",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kong_Hank 我去还有福瑞控"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2113805378437705953",
+        "created_at": "2026-10-25T03:19:16.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T04:19:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114195059654668353"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "722248615716978688",
+              "start": 0,
+              "username": "Kong_Hank"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114195059654668353",
+        "in_reply_to_user_id": "722248615716978688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113805378437705953",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kong_Hank 我去还有福瑞控"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "722248615716978688",
+        "conversation_id": "2113805378437705953",
+        "created_at": "2026-10-24T01:30:49.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T02:30:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113805378437705953"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113805378437705953",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 201,
+          "impression_count": 160533,
+          "like_count": 4000,
+          "quote_count": 67,
+          "reply_count": 116,
+          "retweet_count": 312
+        },
+        "reply_settings": "everyone",
+        "text": "其实我感觉女同就是没遇到喜欢的男的，男同就是没遇到喜欢的女的，直男就是没遇到喜欢的男的，直女就是没遇到喜欢的女的，而喜欢人的是因为没有遇见喜欢的动物。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "谢谢你听我的絮絮叨叨   没在就是梯子掉了  不定时锁推",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2114195059654668353",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2038267583536013355",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3073,
+          "following_count": 80,
+          "like_count": 5263,
+          "listed_count": 1,
+          "media_count": 45,
+          "tweet_count": 2323
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-04-19T02:21:03.000Z",
+        "description": "赛博乐子人，民办诗人，喜欢鼓捣点SI，不嘴臭不站队。\n备用：@AkiraKey1123",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 30,
+                "username": "AkiraKey1123"
+              }
+            ]
+          }
+        },
+        "id": "722248615716978688",
+        "is_identity_verified": false,
+        "location": "Uranus",
+        "most_recent_tweet_id": "2114182407469605236",
+        "name": "清郎",
+        "pinned_tweet_id": "2108924167173390611",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/722248615716978688/1791765366",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998005078113095680/QHJ0qXyl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6024,
+          "following_count": 5458,
+          "like_count": 7698,
+          "listed_count": 9,
+          "media_count": 1839,
+          "tweet_count": 22451
+        },
+        "url": "",
+        "username": "Kong_Hank",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

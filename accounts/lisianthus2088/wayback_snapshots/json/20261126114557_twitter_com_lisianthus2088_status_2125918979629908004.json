@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2125541241827795364",
+    "created_at": "2026-11-26T11:45:57.000Z",
+    "display_text_range": [
+      10,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T12:45:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125918979629908004"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2010597701285765122",
+          "start": 0,
+          "username": "btbylwty"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125918979629908004",
+    "in_reply_to_user_id": "2010597701285765122",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125632657857884577",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@btbylwty 太鬼了我不应该去找这主页，到底是谁发色情照博关注我不说"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 825,
+        "media_key": "3_2125632640682213376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_Dn-bWwAAbpWW.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2125541241827795364",
+        "created_at": "2026-11-26T11:45:57.000Z",
+        "display_text_range": [
+          10,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T12:45:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125918979629908004"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2010597701285765122",
+              "start": 0,
+              "username": "btbylwty"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125918979629908004",
+        "in_reply_to_user_id": "2010597701285765122",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125632657857884577",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@btbylwty 太鬼了我不应该去找这主页，到底是谁发色情照博关注我不说"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125632640682213376"
+          ]
+        },
+        "author_id": "2010597701285765122",
+        "conversation_id": "2125541241827795364",
+        "created_at": "2026-11-25T16:48:12.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T17:48:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125632657857884577"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/X5xviPHQL8",
+              "end": 40,
+              "expanded_url": "https://x.com/btbylwty/status/2125632657857884577/photo/1",
+              "media_key": "3_2125632640682213376",
+              "start": 17,
+              "url": "https://t.co/X5xviPHQL8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125632657857884577",
+        "in_reply_to_user_id": "2010597701285765122",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125632640682213376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 32006,
+          "like_count": 216,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125625319969395150",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "毕业了打卡一下\n📍总要毕业一次吧 https://t.co/X5xviPHQL8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2125918979629908004",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2047525562609197239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3067,
+          "following_count": 77,
+          "like_count": 5405,
+          "listed_count": 1,
+          "media_count": 50,
+          "tweet_count": 2413
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-12T06:20:29.000Z",
+        "description": "爱你哟",
+        "id": "2010597701285765122",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125914916460618178",
+        "name": "别再无视我的泪",
+        "pinned_tweet_id": "2125169392023405043",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2010597701285765122/1773291157",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106828544034971648/BknRIZPd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 253,
+          "following_count": 0,
+          "like_count": 137,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 328
+        },
+        "url": "",
+        "username": "btbylwty",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

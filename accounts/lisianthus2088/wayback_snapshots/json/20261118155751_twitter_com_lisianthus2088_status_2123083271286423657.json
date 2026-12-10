@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2123083271286423657",
+    "created_at": "2026-11-18T15:57:51.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T16:57:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123083271286423657"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2073835944248221696",
+          "start": 3,
+          "username": "qaq_anan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123083271286423657",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 489
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122349319177302347",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qaq_anan: 其实我有一个xp是，对方在想我了的时候会对着我的日常照片意淫，或者在撸的时候，脑子里想着的是我的样子，这样感觉好色啊，平时两个人见面，聊天的时候一本正经的，结果私下偷偷对着我的照片打飞机，感觉很反差（前提是对方是cruch或者暧昧对象或者男朋友才可以…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2123083271286423657",
+        "created_at": "2026-11-18T15:57:51.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T16:57:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123083271286423657"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2073835944248221696",
+              "start": 3,
+              "username": "qaq_anan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123083271286423657",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 489
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122349319177302347",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qaq_anan: 其实我有一个xp是，对方在想我了的时候会对着我的日常照片意淫，或者在撸的时候，脑子里想着的是我的样子，这样感觉好色啊，平时两个人见面，聊天的时候一本正经的，结果私下偷偷对着我的照片打飞机，感觉很反差（前提是对方是cruch或者暧昧对象或者男朋友才可以…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2073835944248221696",
+        "conversation_id": "2122349319177302347",
+        "created_at": "2026-11-16T15:21:23.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T16:21:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122349319177302347"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122349319177302347",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 643,
+          "impression_count": 219830,
+          "like_count": 6046,
+          "quote_count": 76,
+          "reply_count": 129,
+          "retweet_count": 489
+        },
+        "reply_settings": "everyone",
+        "text": "其实我有一个xp是，对方在想我了的时候会对着我的日常照片意淫，或者在撸的时候，脑子里想着的是我的样子，这样感觉好色啊，平时两个人见面，聊天的时候一本正经的，结果私下偷偷对着我的照片打飞机，感觉很反差（前提是对方是cruch或者暧昧对象或者男朋友才可以🥸）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "你赢了，我要和我的眼泪睡觉了",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2123083271286423657",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2038267583536013355",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3067,
+          "following_count": 78,
+          "like_count": 5278,
+          "listed_count": 1,
+          "media_count": 43,
+          "tweet_count": 2345
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-05T18:34:29.000Z",
+        "description": "真人。\n随便发的\n叫我干嘛。\n只关注黄推",
+        "id": "2073835944248221696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123083089446629731",
+        "name": "干嘛。",
+        "pinned_tweet_id": "2116502038926541141",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2073835944248221696/1793169474",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116765214117109761/c8qX8Bch_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 334,
+          "following_count": 65,
+          "like_count": 4127,
+          "listed_count": 1,
+          "media_count": 142,
+          "tweet_count": 964
+        },
+        "url": "",
+        "username": "qaq_anan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

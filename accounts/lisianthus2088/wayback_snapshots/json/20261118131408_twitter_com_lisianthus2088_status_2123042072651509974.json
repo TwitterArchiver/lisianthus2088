@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2123042072651509974",
+    "created_at": "2026-11-18T13:14:08.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T14:14:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123042072651509974"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Eternalaporia1…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/Eternalaporia1/status/2122697991077159042",
+          "start": 4,
+          "url": "https://t.co/FgV30kvg5I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123042072651509974",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122697991077159042",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好忧郁 https://t.co/FgV30kvg5I"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7174,
+        "height": 720,
+        "media_key": "13_2122697938329608192",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122697938329608192/img/f1aCh94w9H80rdkX.jpg",
+        "public_metrics": {
+          "view_count": 110430
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122697938329608192/vid/avc1/480x270/iBql_xd3aWxsEbJq.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122697938329608192/vid/avc1/640x360/8aW-br46bI7r2Pod.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122697938329608192/vid/avc1/1280x720/Q9WjSuAj-rCkFjFp.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122697938329608192/pl/p_nsAgYbvMiMEUBP.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2123042072651509974",
+        "created_at": "2026-11-18T13:14:08.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T14:14:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123042072651509974"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Eternalaporia1…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/Eternalaporia1/status/2122697991077159042",
+              "start": 4,
+              "url": "https://t.co/FgV30kvg5I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123042072651509974",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122697991077159042",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好忧郁 https://t.co/FgV30kvg5I"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122697938329608192"
+          ]
+        },
+        "author_id": "2122679577419927552",
+        "conversation_id": "2122697991077159042",
+        "created_at": "2026-11-17T14:26:53.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:26:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122697991077159042"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pgnjFkOlqs",
+              "end": 67,
+              "expanded_url": "https://x.com/Eternalaporia1/status/2122697991077159042/video/1",
+              "media_key": "13_2122697938329608192",
+              "start": 44,
+              "url": "https://t.co/pgnjFkOlqs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122697991077159042",
+        "lang": "fa",
+        "media_metadata": [
+          {
+            "media_key": "13_2122697938329608192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1298,
+          "impression_count": 304243,
+          "like_count": 20047,
+          "quote_count": 70,
+          "reply_count": 2,
+          "retweet_count": 2671
+        },
+        "reply_settings": "following",
+        "text": "من وقتی ناراحت میشم و زورم به هیچی نمیرسه : https://t.co/pgnjFkOlqs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "你赢了，我要和我的眼泪睡觉了",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2123042072651509974",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2038267583536013355",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3067,
+          "following_count": 76,
+          "like_count": 5269,
+          "listed_count": 1,
+          "media_count": 43,
+          "tweet_count": 2345
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-17T13:24:02.000Z",
+        "description": "A mind full of questions\nA soul without answers.",
+        "id": "2122679577419927552",
+        "is_identity_verified": false,
+        "location": "Irani, Brasil",
+        "most_recent_tweet_id": "2122777903545139418",
+        "name": "saeid",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2122679577419927552/1794922355",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122683619063787520/V7KJG0an_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 104,
+          "like_count": 262,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 16
+        },
+        "url": "",
+        "username": "Eternalaporia1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

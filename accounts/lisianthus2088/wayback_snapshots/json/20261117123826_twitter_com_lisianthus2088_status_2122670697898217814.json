@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2122670697898217814",
+    "created_at": "2026-11-17T12:38:26.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T13:38:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122670697898217814"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1276195734623145984",
+          "start": 3,
+          "username": "strawberryuuuu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122670697898217814",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1302
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121630845773754809",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @strawberryuuuu: 宝宝对不起，本来想吃春药榨干你的，错吃成褪黑素了，宝宝我先睡噜…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2122670697898217814",
+        "created_at": "2026-11-17T12:38:26.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T13:38:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122670697898217814"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1276195734623145984",
+              "start": 3,
+              "username": "strawberryuuuu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122670697898217814",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1302
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121630845773754809",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @strawberryuuuu: 宝宝对不起，本来想吃春药榨干你的，错吃成褪黑素了，宝宝我先睡噜…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1276195734623145984",
+        "conversation_id": "2121630845773754809",
+        "created_at": "2026-11-14T15:46:26.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T16:46:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121630845773754809"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121630845773754809",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 844,
+          "impression_count": 461690,
+          "like_count": 17865,
+          "quote_count": 161,
+          "reply_count": 191,
+          "retweet_count": 1302
+        },
+        "reply_settings": "everyone",
+        "text": "宝宝对不起，本来想吃春药榨干你的，错吃成褪黑素了，宝宝我先睡噜…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "你赢了，我要和我的眼泪睡觉了",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2122670697898217814",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2038267583536013355",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3069,
+          "following_count": 76,
+          "like_count": 5212,
+          "listed_count": 1,
+          "media_count": 44,
+          "tweet_count": 2336
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-25T16:49:20.000Z",
+        "description": "柏拉图 | 颜控 声控 钱控 | 不卖不约不卡纯爱发 | 不闲聊没有理未关注以及我不感兴趣的人的义务 | 提问箱💌→https://t.co/5NlUEza8IU",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/stawberry84451",
+                "end": 81,
+                "expanded_url": "https://ngl.link/stawberry84451",
+                "start": 58,
+                "url": "https://t.co/5NlUEza8IU"
+              }
+            ]
+          }
+        },
+        "id": "1276195734623145984",
+        "is_identity_verified": false,
+        "location": "V只加熟悉的互关，你硬要加只有 888🚪纯绿无朋友圈不聊天",
+        "most_recent_tweet_id": "2122670516805022196",
+        "name": "Strawberry",
+        "pinned_tweet_id": "2069723525334831270",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1276195734623145984/1792602636",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105097382526656512/z4sd9EI2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4404,
+          "following_count": 88,
+          "like_count": 8827,
+          "listed_count": 9,
+          "media_count": 410,
+          "tweet_count": 3425
+        },
+        "url": "",
+        "username": "strawberryuuuu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

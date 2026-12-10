@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2112525379089072408",
+    "created_at": "2026-10-20T15:51:35.000Z",
+    "display_text_range": [
+      12,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T16:51:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112572444527796470"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1767018754377220096",
+          "start": 0,
+          "username": "KongzheOVO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112572444527796470",
+    "in_reply_to_user_id": "1767018754377220096",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112557502709772389",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KongzheOVO 哦不不不这不是我的本意，我本来发完就写了评论研究真笑假笑发力是不是不一样但是被冲下去了，其实我真只是好奇为什么她们都长这么像而已呃啊啊啊   。。很多爱笑的女生笑起来特别可爱特别萌啊完全没想说这部分来着orz"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2112525379089072408",
+        "created_at": "2026-10-20T15:51:35.000Z",
+        "display_text_range": [
+          12,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T16:51:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112572444527796470"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1767018754377220096",
+              "start": 0,
+              "username": "KongzheOVO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112572444527796470",
+        "in_reply_to_user_id": "1767018754377220096",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112557502709772389",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KongzheOVO 哦不不不这不是我的本意，我本来发完就写了评论研究真笑假笑发力是不是不一样但是被冲下去了，其实我真只是好奇为什么她们都长这么像而已呃啊啊啊   。。很多爱笑的女生笑起来特别可爱特别萌啊完全没想说这部分来着orz"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1767018754377220096",
+        "conversation_id": "2112525379089072408",
+        "created_at": "2026-10-20T14:52:12.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T15:52:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112557502709772389"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1992095465559715840",
+              "start": 0,
+              "username": "lisianthus2088"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112557502709772389",
+        "in_reply_to_user_id": "1992095465559715840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 60,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112525379089072408",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lisianthus2088 我们这种笑点低的咋办。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "谢谢你听我的絮絮叨叨   没在就是梯子掉了  不定时锁推",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2112572444527796470",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2094350895496745137",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3074,
+          "following_count": 78,
+          "like_count": 5235,
+          "listed_count": 2,
+          "media_count": 46,
+          "tweet_count": 2259
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-11T02:44:43.000Z",
+        "description": "号主与外星人共号。🛸",
+        "id": "1767018754377220096",
+        "is_identity_verified": false,
+        "location": "未知领域",
+        "most_recent_tweet_id": "2112557502709772389",
+        "name": "洪车恩与章脑丸",
+        "pinned_tweet_id": "2112150709898764389",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1767018754377220096/1791467967",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107794010144378880/8JTeF1Zo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 172,
+          "like_count": 5037,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 420
+        },
+        "url": "",
+        "username": "KongzheOVO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

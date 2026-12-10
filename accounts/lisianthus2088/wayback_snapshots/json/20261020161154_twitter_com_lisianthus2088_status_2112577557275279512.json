@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2112279234924204309",
+    "created_at": "2026-10-20T16:11:54.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T17:11:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112577557275279512"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2105262597947682816",
+          "start": 0,
+          "username": "KittenLcl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112577557275279512",
+    "in_reply_to_user_id": "2105262597947682816",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112279234924204309",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KittenLcl 别这样说"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2112279234924204309",
+        "created_at": "2026-10-20T16:11:54.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T17:11:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112577557275279512"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2105262597947682816",
+              "start": 0,
+              "username": "KittenLcl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112577557275279512",
+        "in_reply_to_user_id": "2105262597947682816",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112279234924204309",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KittenLcl 别这样说"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105262597947682816",
+        "conversation_id": "2112279234924204309",
+        "created_at": "2026-10-19T20:26:28.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T21:26:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112279234924204309"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112279234924204309",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 86,
+          "impression_count": 197916,
+          "like_count": 2744,
+          "quote_count": 30,
+          "reply_count": 313,
+          "retweet_count": 38
+        },
+        "reply_settings": "everyone",
+        "text": "当你是m，而你的crush表示自己已经买好了项圈和情趣内衣\n你兴冲冲地前往酒店，发现他已经全部在自己身上穿戴完毕"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "谢谢你听我的絮絮叨叨   没在就是梯子掉了  不定时锁推",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2112577557275279512",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2094350895496745137",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3073,
+          "following_count": 79,
+          "like_count": 5240,
+          "listed_count": 2,
+          "media_count": 46,
+          "tweet_count": 2281
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-30T11:46:33.000Z",
+        "description": "请乱翻我的赛博垃圾桶/软软的猫，但是咬人/M，喜欢您来",
+        "id": "2105262597947682816",
+        "is_identity_verified": false,
+        "location": "Washington, DC",
+        "most_recent_tweet_id": "2112431166250758655",
+        "name": "咬人猫",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105269576179077120/2R7_pq9g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 884,
+          "following_count": 58,
+          "like_count": 441,
+          "listed_count": 2,
+          "media_count": 8,
+          "tweet_count": 257
+        },
+        "url": "",
+        "username": "KittenLcl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

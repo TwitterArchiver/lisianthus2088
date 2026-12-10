@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2122649363361255732",
+    "created_at": "2026-11-18T04:52:52.000Z",
+    "display_text_range": [
+      12,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T05:52:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122915922570809741"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2119717509549207552",
+          "start": 0,
+          "username": "Sherry093w"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122915922570809741",
+    "in_reply_to_user_id": "2119717509549207552",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122649363361255732",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Sherry093w 已读不回我？\n那我直接揭晓答案了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2122649350660575232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXUqVpDWUAAdWTa.jpg",
+        "width": 526
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2122649363361255732",
+        "created_at": "2026-11-18T04:52:52.000Z",
+        "display_text_range": [
+          12,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T05:52:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122915922570809741"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2119717509549207552",
+              "start": 0,
+              "username": "Sherry093w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122915922570809741",
+        "in_reply_to_user_id": "2119717509549207552",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122649363361255732",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sherry093w 已读不回我？\n那我直接揭晓答案了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122649350660575232"
+          ]
+        },
+        "author_id": "2119717509549207552",
+        "conversation_id": "2122649363361255732",
+        "created_at": "2026-11-17T11:13:39.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T12:13:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122649363361255732"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/deBF7To4Mb",
+              "end": 23,
+              "expanded_url": "https://x.com/Sherry093w/status/2122649363361255732/photo/1",
+              "media_key": "3_2122649350660575232",
+              "start": 0,
+              "url": "https://t.co/deBF7To4Mb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122649363361255732",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2122649350660575232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 18068,
+          "like_count": 74,
+          "quote_count": 0,
+          "reply_count": 55,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/deBF7To4Mb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "你赢了，我要和我的眼泪睡觉了",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2122915922570809741",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2038267583536013355",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3068,
+          "following_count": 76,
+          "like_count": 5253,
+          "listed_count": 1,
+          "media_count": 43,
+          "tweet_count": 2344
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-09T09:04:42.000Z",
+        "description": "我想发什么就发什么\nTuT\n匿名问https://t.co/SUa9BLGCIY",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sherry093w",
+                "end": 40,
+                "expanded_url": "http://ngl.link/sherry093w",
+                "start": 17,
+                "url": "https://t.co/SUa9BLGCIY"
+              }
+            ]
+          }
+        },
+        "id": "2119717509549207552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122914180173062187",
+        "name": "小悲伤",
+        "pinned_tweet_id": "2122402080594039264",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119717509549207552/1794283715",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120480765855125504/dAlzqD7Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1118,
+          "following_count": 3,
+          "like_count": 152,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 266
+        },
+        "url": "",
+        "username": "Sherry093w",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

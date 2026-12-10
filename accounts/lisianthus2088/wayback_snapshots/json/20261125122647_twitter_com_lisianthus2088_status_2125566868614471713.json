@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2125530125060182424",
+    "created_at": "2026-11-25T12:26:47.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T13:26:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125566868614471713"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1707825450532352000",
+          "start": 0,
+          "username": "xiayezileaf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125566868614471713",
+    "in_reply_to_user_id": "1707825450532352000",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125553417640907144",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiayezileaf 摸摸小叶子"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2125530125060182424",
+        "created_at": "2026-11-25T12:26:47.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T13:26:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125566868614471713"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1707825450532352000",
+              "start": 0,
+              "username": "xiayezileaf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125566868614471713",
+        "in_reply_to_user_id": "1707825450532352000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125553417640907144",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiayezileaf 摸摸小叶子"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1707825450532352000",
+        "conversation_id": "2125530125060182424",
+        "created_at": "2026-11-25T11:33:20.000Z",
+        "display_text_range": [
+          16,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:33:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125553417640907144"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1992095465559715840",
+              "start": 0,
+              "username": "lisianthus2088"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125553417640907144",
+        "in_reply_to_user_id": "1992095465559715840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125530125060182424",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lisianthus2088 我应该也是稍微有点轻度焦虑，也不知道是怎么搞得，总会确认自己的钱是否对上，知道一切都没问题还是会打开，还有相册有没有什么没用的垃圾图片，比如什么截图什么的，很烦，但打游戏其实还可以压制住这种感觉，但就像伤疤一样，每次基本已经忘了，会突然跳一下，提醒自己，很烦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2125566868614471713",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2047525562609197239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3064,
+          "following_count": 76,
+          "like_count": 5375,
+          "listed_count": 1,
+          "media_count": 49,
+          "tweet_count": 2393
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-29T18:31:53.000Z",
+        "description": "单纯无聊刷推，感觉有意思，主国内平台\n翻墙是为了看h，还有好看的cos，等等，打游戏，看动漫的普通宅男",
+        "id": "1707825450532352000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125560741470298467",
+        "name": "夏叶子57",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707825450532352000/1766231836",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044382125240303616/ZrFTl34t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 365,
+          "like_count": 4056,
+          "listed_count": 0,
+          "media_count": 302,
+          "tweet_count": 1628
+        },
+        "url": "",
+        "username": "xiayezileaf",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

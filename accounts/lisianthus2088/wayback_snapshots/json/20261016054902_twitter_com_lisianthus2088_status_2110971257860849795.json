@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2110543428895617259",
+    "created_at": "2026-10-16T05:49:02.000Z",
+    "display_text_range": [
+      17,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T06:49:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110971257860849795"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1654136794655653888",
+          "start": 0,
+          "username": "Usemywife909389"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110971257860849795",
+    "in_reply_to_user_id": "1654136794655653888",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110543428895617259",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Usemywife909389 该死这到底是什么剧快告诉我"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 38498,
+        "height": 720,
+        "media_key": "13_2110543349136695296",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110543349136695296/img/DyCMeMEUrP26Jntd.jpg",
+        "public_metrics": {
+          "view_count": 86605
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110543349136695296/vid/avc1/476x270/gEjVKBejekgt80bb.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110543349136695296/vid/avc1/634x360/84y2B2kJwcHrQGTG.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110543349136695296/vid/avc1/1270x720/HC6f1j0aeHpuELt_.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110543349136695296/pl/lFzlCJrz_eBmYhDu.m3u8"
+          }
+        ],
+        "width": 1270
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2110543428895617259",
+        "created_at": "2026-10-16T05:49:02.000Z",
+        "display_text_range": [
+          17,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T06:49:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110971257860849795"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1654136794655653888",
+              "start": 0,
+              "username": "Usemywife909389"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110971257860849795",
+        "in_reply_to_user_id": "1654136794655653888",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110543428895617259",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Usemywife909389 该死这到底是什么剧快告诉我"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110543349136695296"
+          ]
+        },
+        "author_id": "1654136794655653888",
+        "conversation_id": "2110543428895617259",
+        "created_at": "2026-10-15T01:29:00.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T02:29:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110543428895617259"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vadRCUbKRh",
+              "end": 37,
+              "expanded_url": "https://x.com/Usemywife909389/status/2110543428895617259/video/1",
+              "media_key": "13_2110543349136695296",
+              "start": 14,
+              "url": "https://t.co/vadRCUbKRh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110543428895617259",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2110543349136695296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 740,
+          "impression_count": 125563,
+          "like_count": 2395,
+          "quote_count": 49,
+          "reply_count": 45,
+          "retweet_count": 112
+        },
+        "reply_settings": "everyone",
+        "text": "大Dom被小Brat调惨了 https://t.co/vadRCUbKRh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "谢谢你听我的絮絮叨叨   没在就是梯子掉了  不定时锁推",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2110971257860849795",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2094350895496745137",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3048,
+          "following_count": 78,
+          "like_count": 5148,
+          "listed_count": 1,
+          "media_count": 26,
+          "tweet_count": 2186
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-04T14:52:10.000Z",
+        "description": "足控｜Lolita控｜NTR｜Lo娘s控",
+        "id": "1654136794655653888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110720874248839272",
+        "name": "UseMyWifePlease",
+        "pinned_tweet_id": "1902623742695718998",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1654136794655653888/1787228399",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1684878568147607552/MMtKt__d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8096,
+          "following_count": 86,
+          "like_count": 2378,
+          "listed_count": 34,
+          "media_count": 8,
+          "tweet_count": 418
+        },
+        "url": "",
+        "username": "Usemywife909389",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

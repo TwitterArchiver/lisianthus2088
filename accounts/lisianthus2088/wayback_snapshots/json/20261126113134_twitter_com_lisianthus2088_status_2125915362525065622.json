@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2125806277523882218",
+    "created_at": "2026-11-26T11:31:34.000Z",
+    "display_text_range": [
+      23,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T12:31:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125915362525065622"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1584061393543626752",
+          "start": 0,
+          "username": "borzoisama"
+        },
+        {
+          "end": 22,
+          "id": "2060631686401101824",
+          "start": 12,
+          "username": "Jurispeak"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125915362525065622",
+    "in_reply_to_user_id": "1584061393543626752",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125879861323710477",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@borzoisama @Jurispeak 深受教诲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2125806277523882218",
+        "created_at": "2026-11-26T11:31:34.000Z",
+        "display_text_range": [
+          23,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T12:31:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125915362525065622"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1584061393543626752",
+              "start": 0,
+              "username": "borzoisama"
+            },
+            {
+              "end": 22,
+              "id": "2060631686401101824",
+              "start": 12,
+              "username": "Jurispeak"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125915362525065622",
+        "in_reply_to_user_id": "1584061393543626752",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125879861323710477",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@borzoisama @Jurispeak 深受教诲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1584061393543626752",
+        "conversation_id": "2125806277523882218",
+        "created_at": "2026-11-26T09:10:30.000Z",
+        "display_text_range": [
+          11,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T10:10:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125879861323710477"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2060631686401101824",
+              "start": 0,
+              "username": "Jurispeak"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125879861323710477",
+        "in_reply_to_user_id": "2060631686401101824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5678,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125806277523882218",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jurispeak 和上一个养胃前任每次想做爱了都得说分手🥲"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2125915362525065622",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2047525562609197239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3067,
+          "following_count": 76,
+          "like_count": 5397,
+          "listed_count": 1,
+          "media_count": 50,
+          "tweet_count": 2408
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-23T05:57:34.000Z",
+        "description": "超绝低精力抽象乐子狗狗人",
+        "id": "1584061393543626752",
+        "is_identity_verified": false,
+        "location": "被子里",
+        "most_recent_tweet_id": "2125879861323710477",
+        "name": "敗犬",
+        "pinned_tweet_id": "2100467478375895309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1584061393543626752/1734435901",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1888152214830796800/L3dMIwTa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1145,
+          "following_count": 183,
+          "like_count": 39308,
+          "listed_count": 2,
+          "media_count": 945,
+          "tweet_count": 11581
+        },
+        "url": "",
+        "username": "borzoisama",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T08:06:07.000Z",
+        "description": "我是水宝( ´▽｀)只有智商高的人才懂我的帖子在说什么\n颜控(´･_･`)我喜欢帅帅的脸和有健身痕迹的胸腹背臂肌(^_^)a\n欢迎股友交流o(≧v≦)o和气生财",
+        "id": "2060631686401101824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125842270339633637",
+        "name": "Water",
+        "pinned_tweet_id": "2117541930582315374",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060631686401101824/1792299702",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118601037078757376/m_Lyr0Zz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 747,
+          "following_count": 31,
+          "like_count": 5450,
+          "listed_count": 4,
+          "media_count": 103,
+          "tweet_count": 992
+        },
+        "url": "",
+        "username": "Jurispeak",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

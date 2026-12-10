@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2112592255844499726",
+    "created_at": "2026-10-21T01:20:12.000Z",
+    "display_text_range": [
+      11,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T02:20:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112715543837093904"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2099765078165684224",
+          "start": 0,
+          "username": "DubTabApp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112715543837093904",
+    "in_reply_to_user_id": "2099765078165684224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112683466387308851",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DubTabApp 不瞒你说这是我原本的计划。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2112592255844499726",
+        "created_at": "2026-10-21T01:20:12.000Z",
+        "display_text_range": [
+          11,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T02:20:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112715543837093904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2099765078165684224",
+              "start": 0,
+              "username": "DubTabApp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112715543837093904",
+        "in_reply_to_user_id": "2099765078165684224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112683466387308851",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DubTabApp 不瞒你说这是我原本的计划。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2099765078165684224",
+        "conversation_id": "2112592255844499726",
+        "created_at": "2026-10-20T23:12:44.000Z",
+        "display_text_range": [
+          16,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T00:12:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112683466387308851"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1992095465559715840",
+              "start": 0,
+              "username": "lisianthus2088"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112683466387308851",
+        "in_reply_to_user_id": "1992095465559715840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112592255844499726",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lisianthus2088 为了让对方的翻译器好懂，硬是把自己活成了人工预处理器😂 不如换个玩法：你说英语、他们说中文，翻译器只在卡住时才上场，两边都能练到。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "谢谢你听我的絮絮叨叨   没在就是梯子掉了  不定时锁推",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2112715543837093904",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2094350895496745137",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3075,
+          "following_count": 79,
+          "like_count": 5266,
+          "listed_count": 1,
+          "media_count": 46,
+          "tweet_count": 2306
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-15T07:39:41.000Z",
+        "description": "Watch any online course or video in your language. Real-time translated subtitles & dubbing for Chrome, Windows and Mac.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "dubtab.com/?utm_source=x&…",
+                "end": 23,
+                "expanded_url": "https://dubtab.com/?utm_source=x&utm_medium=bio",
+                "start": 0,
+                "url": "https://t.co/4VTQpxtUYR"
+              }
+            ]
+          }
+        },
+        "id": "2099765078165684224",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112712461375738007",
+        "name": "DubTab",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099767370877157376/ZgD_SLxw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 11,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 158
+        },
+        "url": "https://t.co/4VTQpxtUYR",
+        "username": "DubTabApp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

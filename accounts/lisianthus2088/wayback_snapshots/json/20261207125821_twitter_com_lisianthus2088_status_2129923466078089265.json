@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2129466672566419798",
+    "created_at": "2026-12-07T12:58:21.000Z",
+    "display_text_range": [
+      10,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T13:58:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129923466078089265"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2086445628679213056",
+          "start": 0,
+          "username": "sampocsn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129923466078089265",
+    "in_reply_to_user_id": "2086445628679213056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129466672566419798",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sampocsn 年上是一种感觉🥺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2129466672566419798",
+        "created_at": "2026-12-07T12:58:21.000Z",
+        "display_text_range": [
+          10,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T13:58:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129923466078089265"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2086445628679213056",
+              "start": 0,
+              "username": "sampocsn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129923466078089265",
+        "in_reply_to_user_id": "2086445628679213056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129466672566419798",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sampocsn 年上是一种感觉🥺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086445628679213056",
+        "conversation_id": "2129466672566419798",
+        "created_at": "2026-12-06T06:43:12.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:43:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129466672566419798"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129466672566419798",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 64337,
+          "like_count": 1930,
+          "quote_count": 72,
+          "reply_count": 45,
+          "retweet_count": 238
+        },
+        "reply_settings": "everyone",
+        "text": "我特别爱撒娇爱卖萌所以只能接受年上。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2129923466078089265",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2038967242029965473",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3050,
+          "following_count": 79,
+          "like_count": 5447,
+          "listed_count": 1,
+          "media_count": 49,
+          "tweet_count": 2426
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T13:34:03.000Z",
+        "description": "敏感脆弱玻璃心 | 全是碎碎念之人\n没有免费陪聊的义务 随缘回私信 不加联系方式\n给我发丑坤吧的全家死了",
+        "id": "2086445628679213056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129911048614678666",
+        "name": "sampocsn",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086445628679213056/1795564615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127476979939348480/SKMxNsvi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 88,
+          "following_count": 54,
+          "like_count": 195,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 496
+        },
+        "url": "",
+        "username": "sampocsn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

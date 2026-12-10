@@ -1,0 +1,369 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1763716253963681792"
+      ],
+      "media_source_tweet_id": [
+        "1763716268228571200"
+      ]
+    },
+    "author_id": "1992095465559715840",
+    "conversation_id": "2123378549436657977",
+    "created_at": "2026-11-19T11:31:11.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T12:31:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123378549436657977"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2116646222702231552",
+          "start": 3,
+          "username": "hhbt3s"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/otzY9WKYme",
+          "end": 59,
+          "expanded_url": "https://x.com/8tayf/status/1763716268228571200/video/1",
+          "media_key": "7_1763716253963681792",
+          "start": 36,
+          "url": "https://t.co/otzY9WKYme"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123378549436657977",
+    "lang": "ar",
+    "media_metadata": [
+      {
+        "media_key": "7_1763716253963681792"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1777
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123099932722954630",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hhbt3s: انا بعد ماقلت مافيني شي\nhttps://t.co/otzY9WKYme"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8396,
+        "height": 600,
+        "media_key": "7_1763716253963681792",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1763716253963681792/pu/img/wdcEQYQe04fA48c2.jpg",
+        "public_metrics": {
+          "view_count": 291122
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1763716253963681792/pu/vid/avc1/320x400/F4vXF-fYXlzow5GU.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1763716253963681792/pu/vid/avc1/480x600/tc6hMlpNUkPBg8jB.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1763716253963681792/pu/pl/vNnex0cfc1i9Cwyw.m3u8?tag=12"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1763716253963681792"
+          ],
+          "media_source_tweet_id": [
+            "1763716268228571200"
+          ]
+        },
+        "author_id": "1992095465559715840",
+        "conversation_id": "2123378549436657977",
+        "created_at": "2026-11-19T11:31:11.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T12:31:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123378549436657977"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2116646222702231552",
+              "start": 3,
+              "username": "hhbt3s"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/otzY9WKYme",
+              "end": 59,
+              "expanded_url": "https://x.com/8tayf/status/1763716268228571200/video/1",
+              "media_key": "7_1763716253963681792",
+              "start": 36,
+              "url": "https://t.co/otzY9WKYme"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123378549436657977",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "7_1763716253963681792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1777
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123099932722954630",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hhbt3s: انا بعد ماقلت مافيني شي\nhttps://t.co/otzY9WKYme"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1763716253963681792"
+          ],
+          "media_source_tweet_id": [
+            "1763716268228571200"
+          ]
+        },
+        "author_id": "2116646222702231552",
+        "conversation_id": "2123099932722954630",
+        "created_at": "2026-11-18T17:04:03.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:04:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123099932722954630"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/otzY9WKYme",
+              "end": 47,
+              "expanded_url": "https://x.com/8tayf/status/1763716268228571200/video/1",
+              "media_key": "7_1763716253963681792",
+              "start": 24,
+              "url": "https://t.co/otzY9WKYme"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123099932722954630",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "7_1763716253963681792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 588,
+          "impression_count": 94213,
+          "like_count": 8307,
+          "quote_count": 44,
+          "reply_count": 5,
+          "retweet_count": 1777
+        },
+        "reply_settings": "everyone",
+        "text": "انا بعد ماقلت مافيني شي\nhttps://t.co/otzY9WKYme"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1763716253963681792"
+          ]
+        },
+        "author_id": "771791584765550593",
+        "conversation_id": "1763716268228571200",
+        "created_at": "2024-03-02T00:01:41.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2024-03-02T01:01:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1763716268228571200"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/w6kWklwvPc",
+              "end": 23,
+              "expanded_url": "https://x.com/8tayf/status/1763716268228571200/video/1",
+              "media_key": "7_1763716253963681792",
+              "start": 0,
+              "url": "https://t.co/w6kWklwvPc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1763716268228571200",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "7_1763716253963681792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 50,
+          "impression_count": 908514,
+          "like_count": 38,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/w6kWklwvPc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "你赢了，我要和我的眼泪睡觉了",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2123378549436657977",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2038267583536013355",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3063,
+          "following_count": 78,
+          "like_count": 5294,
+          "listed_count": 1,
+          "media_count": 43,
+          "tweet_count": 2348
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-31T21:39:49.000Z",
+        "description": "",
+        "id": "2116646222702231552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123365195992924423",
+        "name": "الملكه",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2116646222702231552/1794868775",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123185416249430016/chYOLQUn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 14,
+          "like_count": 493,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 144
+        },
+        "url": "",
+        "username": "hhbt3s",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

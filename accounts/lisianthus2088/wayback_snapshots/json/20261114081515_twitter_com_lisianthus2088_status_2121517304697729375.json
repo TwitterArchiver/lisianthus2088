@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120983783566422016"
+      ],
+      "media_source_tweet_id": [
+        "2120983818681090530"
+      ]
+    },
+    "author_id": "1992095465559715840",
+    "conversation_id": "2121517304697729375",
+    "created_at": "2026-11-14T08:15:15.000Z",
+    "display_text_range": [
+      0,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T09:15:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121517304697729375"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1745056173626200065",
+          "start": 3,
+          "username": "_Fwto"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3w6QEmTdVi",
+          "end": 78,
+          "expanded_url": "https://x.com/Nerotheleo/status/2120983818681090530/video/1",
+          "media_key": "13_2120983783566422016",
+          "start": 55,
+          "url": "https://t.co/3w6QEmTdVi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121517304697729375",
+    "lang": "fa",
+    "media_metadata": [
+      {
+        "media_key": "13_2120983783566422016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3723
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121269487190048977",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @_Fwto: من وقتی ناراحت میشم و زورم به هیچی نمیرسه : https://t.co/3w6QEmTdVi"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7128,
+        "height": 720,
+        "media_key": "13_2120983783566422016",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120983783566422016/img/7KWUtUHA3eerbRrS.jpg",
+        "public_metrics": {
+          "view_count": 110000
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120983783566422016/vid/avc1/480x270/5tmsU95AgDv9REsF.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120983783566422016/vid/avc1/640x360/0aIe21-EPicia--J.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120983783566422016/vid/avc1/1280x720/SXLudheY_jXF3clc.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120983783566422016/pl/1LQ92YpG_hgs1bV6.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120983783566422016"
+          ],
+          "media_source_tweet_id": [
+            "2120983818681090530"
+          ]
+        },
+        "author_id": "1992095465559715840",
+        "conversation_id": "2121517304697729375",
+        "created_at": "2026-11-14T08:15:15.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:15:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121517304697729375"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1745056173626200065",
+              "start": 3,
+              "username": "_Fwto"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3w6QEmTdVi",
+              "end": 78,
+              "expanded_url": "https://x.com/Nerotheleo/status/2120983818681090530/video/1",
+              "media_key": "13_2120983783566422016",
+              "start": 55,
+              "url": "https://t.co/3w6QEmTdVi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121517304697729375",
+        "lang": "fa",
+        "media_metadata": [
+          {
+            "media_key": "13_2120983783566422016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3723
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121269487190048977",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @_Fwto: من وقتی ناراحت میشم و زورم به هیچی نمیرسه : https://t.co/3w6QEmTdVi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120983783566422016"
+          ],
+          "media_source_tweet_id": [
+            "2120983818681090530"
+          ]
+        },
+        "author_id": "1745056173626200065",
+        "conversation_id": "2121269487190048977",
+        "created_at": "2026-11-13T15:50:31.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T16:50:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121269487190048977"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3w6QEmTdVi",
+              "end": 67,
+              "expanded_url": "https://x.com/Nerotheleo/status/2120983818681090530/video/1",
+              "media_key": "13_2120983783566422016",
+              "start": 44,
+              "url": "https://t.co/3w6QEmTdVi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121269487190048977",
+        "lang": "fa",
+        "media_metadata": [
+          {
+            "media_key": "13_2120983783566422016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 820,
+          "impression_count": 197696,
+          "like_count": 20599,
+          "quote_count": 77,
+          "reply_count": 5,
+          "retweet_count": 3723
+        },
+        "reply_settings": "everyone",
+        "text": "من وقتی ناراحت میشم و زورم به هیچی نمیرسه : https://t.co/3w6QEmTdVi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120983783566422016"
+          ]
+        },
+        "author_id": "2067855369775296512",
+        "conversation_id": "2120983818681090530",
+        "created_at": "2026-11-12T20:55:23.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T21:55:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120983818681090530"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JtMZWqWbro",
+              "end": 44,
+              "expanded_url": "https://x.com/Nerotheleo/status/2120983818681090530/video/1",
+              "media_key": "13_2120983783566422016",
+              "start": 21,
+              "url": "https://t.co/JtMZWqWbro"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120983818681090530",
+        "lang": "fa",
+        "media_metadata": [
+          {
+            "media_key": "13_2120983783566422016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 318,
+          "impression_count": 241094,
+          "like_count": 6067,
+          "quote_count": 17,
+          "reply_count": 7,
+          "retweet_count": 405
+        },
+        "reply_settings": "everyone",
+        "text": "دلم براش تنگ شده بود https://t.co/JtMZWqWbro"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "你赢了，我要和我的眼泪睡觉了",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2121517304697729375",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2038267583536013355",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3068,
+          "following_count": 76,
+          "like_count": 5244,
+          "listed_count": 1,
+          "media_count": 45,
+          "tweet_count": 2329
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T12:13:21.000Z",
+        "description": "🐈‍⬛",
+        "id": "1745056173626200065",
+        "is_identity_verified": false,
+        "location": "sari",
+        "most_recent_tweet_id": "2121502328519905644",
+        "name": "𝐅𝐚𝐞",
+        "pinned_tweet_id": "1932008956550844565",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745056173626200065/1781823688",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1946551599456727040/3e9fRCdC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2046,
+          "following_count": 1090,
+          "like_count": 50958,
+          "listed_count": 1,
+          "media_count": 1156,
+          "tweet_count": 15594
+        },
+        "url": "",
+        "username": "_Fwto",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

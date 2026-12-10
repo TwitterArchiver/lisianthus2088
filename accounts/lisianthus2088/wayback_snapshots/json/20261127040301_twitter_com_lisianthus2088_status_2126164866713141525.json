@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2126164866713141525",
+    "created_at": "2026-11-27T04:03:01.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T05:03:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126164866713141525"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/flunxo2/status…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/flunxo2/status/2126038610562466036",
+          "start": 6,
+          "url": "https://t.co/yhUbkndtf1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126164866713141525",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126038610562466036",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我需要这个 https://t.co/yhUbkndtf1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 251,
+        "media_key": "3_2126038604400992256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYE02LIWoAAsZu8.jpg",
+        "width": 235
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2126164866713141525",
+        "created_at": "2026-11-27T04:03:01.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T05:03:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126164866713141525"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/flunxo2/status…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/flunxo2/status/2126038610562466036",
+              "start": 6,
+              "url": "https://t.co/yhUbkndtf1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126164866713141525",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126038610562466036",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我需要这个 https://t.co/yhUbkndtf1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126038604400992256"
+          ]
+        },
+        "author_id": "1511989239382224902",
+        "conversation_id": "2126038610562466036",
+        "created_at": "2026-11-26T19:41:19.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T20:41:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126038610562466036"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tu3UtQcKGa",
+              "end": 23,
+              "expanded_url": "https://x.com/flunxo2/status/2126038610562466036/photo/1",
+              "media_key": "3_2126038604400992256",
+              "start": 0,
+              "url": "https://t.co/tu3UtQcKGa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126038610562466036",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2126038604400992256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 258,
+          "impression_count": 99793,
+          "like_count": 9701,
+          "quote_count": 77,
+          "reply_count": 7,
+          "retweet_count": 1330
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/tu3UtQcKGa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2126164866713141525",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2047525562609197239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3065,
+          "following_count": 78,
+          "like_count": 5430,
+          "listed_count": 2,
+          "media_count": 49,
+          "tweet_count": 2418
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-07T08:48:23.000Z",
+        "description": "hola, subo vídeos graciosos de gatos y otros animales - I share funny videos of cats and other animals. Pujo videos de gats i d'altres animals.",
+        "id": "1511989239382224902",
+        "is_identity_verified": false,
+        "location": "gatolandia",
+        "most_recent_tweet_id": "2126082201599017400",
+        "name": "flunxo2",
+        "pinned_tweet_id": "1535651566698614785",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511989239382224902/1649674231",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004944960928260096/mHs3pvc8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20920,
+          "following_count": 16782,
+          "like_count": 166210,
+          "listed_count": 56,
+          "media_count": 18368,
+          "tweet_count": 51678
+        },
+        "url": "",
+        "username": "flunxo2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

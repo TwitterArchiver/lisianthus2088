@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126167001370386432"
+      ],
+      "media_source_tweet_id": [
+        "2126267287887892868"
+      ]
+    },
+    "author_id": "1992095465559715840",
+    "conversation_id": "2126324005447794952",
+    "created_at": "2026-11-27T14:35:22.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T15:35:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126324005447794952"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1229339756779069440",
+          "start": 3,
+          "username": "guangzaizai1314"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/h6MCHp36dJ",
+          "end": 53,
+          "expanded_url": "https://x.com/guangzaizai1314/status/2126267287887892868/photo/1",
+          "media_key": "3_2126167001370386432",
+          "start": 30,
+          "url": "https://t.co/h6MCHp36dJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126324005447794952",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126167001370386432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126267287887892868",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @guangzaizai1314: 这样得我主动私您 https://t.co/h6MCHp36dJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1356,
+        "media_key": "3_2126167001370386432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGpn3HW4AAXNI-.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126167001370386432"
+          ],
+          "media_source_tweet_id": [
+            "2126267287887892868"
+          ]
+        },
+        "author_id": "1992095465559715840",
+        "conversation_id": "2126324005447794952",
+        "created_at": "2026-11-27T14:35:22.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:35:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126324005447794952"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1229339756779069440",
+              "start": 3,
+              "username": "guangzaizai1314"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/h6MCHp36dJ",
+              "end": 53,
+              "expanded_url": "https://x.com/guangzaizai1314/status/2126267287887892868/photo/1",
+              "media_key": "3_2126167001370386432",
+              "start": 30,
+              "url": "https://t.co/h6MCHp36dJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126324005447794952",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126167001370386432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126267287887892868",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @guangzaizai1314: 这样得我主动私您 https://t.co/h6MCHp36dJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126167001370386432"
+          ]
+        },
+        "author_id": "1229339756779069440",
+        "conversation_id": "2126267287887892868",
+        "created_at": "2026-11-27T10:50:00.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:50:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126267287887892868"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/h6MCHp36dJ",
+              "end": 32,
+              "expanded_url": "https://x.com/guangzaizai1314/status/2126267287887892868/photo/1",
+              "media_key": "3_2126167001370386432",
+              "start": 9,
+              "url": "https://t.co/h6MCHp36dJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126267287887892868",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126167001370386432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1935,
+          "like_count": 96,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "这样得我主动私您 https://t.co/h6MCHp36dJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2126324005447794952",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2047525562609197239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3064,
+          "following_count": 79,
+          "like_count": 5431,
+          "listed_count": 2,
+          "media_count": 49,
+          "tweet_count": 2421
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-17T09:40:52.000Z",
+        "description": "分享一些日常 各种碎碎念 唱歌 抽象 当朋友圈发 偶尔八卦搬运 侵权会删 浇水必回 除非冷却 明天都会补上 谢谢",
+        "id": "1229339756779069440",
+        "is_identity_verified": false,
+        "location": "Osaka-shi Nishinari-ku, Osaka",
+        "most_recent_tweet_id": "2126320136852275629",
+        "name": "Muki",
+        "pinned_tweet_id": "2125960266470789388",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1229339756779069440/1767178648",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120426947532787712/VKctIK_V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5279,
+          "following_count": 5272,
+          "like_count": 18335,
+          "listed_count": 5,
+          "media_count": 169,
+          "tweet_count": 22252
+        },
+        "url": "",
+        "username": "guangzaizai1314",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125038223726723072"
+      ],
+      "media_source_tweet_id": [
+        "2125038228772446578"
+      ]
+    },
+    "author_id": "1992095465559715840",
+    "conversation_id": "2125461271399289265",
+    "created_at": "2026-11-25T05:27:10.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T06:27:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125461271399289265"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1584061393543626752",
+          "start": 3,
+          "username": "borzoisama"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2a4nq3rOme",
+          "end": 39,
+          "expanded_url": "https://x.com/borzoisama/status/2125038228772446578/photo/1",
+          "media_key": "3_2125038223726723072",
+          "start": 16,
+          "url": "https://t.co/2a4nq3rOme"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125461271399289265",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2125038223726723072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125038228772446578",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @borzoisama: https://t.co/2a4nq3rOme"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1323,
+        "media_key": "3_2125038223726723072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX2nAWtbwAAg4bb.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125038223726723072"
+          ],
+          "media_source_tweet_id": [
+            "2125038228772446578"
+          ]
+        },
+        "author_id": "1992095465559715840",
+        "conversation_id": "2125461271399289265",
+        "created_at": "2026-11-25T05:27:10.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:27:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125461271399289265"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1584061393543626752",
+              "start": 3,
+              "username": "borzoisama"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2a4nq3rOme",
+              "end": 39,
+              "expanded_url": "https://x.com/borzoisama/status/2125038228772446578/photo/1",
+              "media_key": "3_2125038223726723072",
+              "start": 16,
+              "url": "https://t.co/2a4nq3rOme"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125461271399289265",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125038223726723072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125038228772446578",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @borzoisama: https://t.co/2a4nq3rOme"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125038223726723072"
+          ]
+        },
+        "author_id": "1584061393543626752",
+        "conversation_id": "2125038228772446578",
+        "created_at": "2026-11-24T01:26:09.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T02:26:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125038228772446578"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2a4nq3rOme",
+              "end": 23,
+              "expanded_url": "https://x.com/borzoisama/status/2125038228772446578/photo/1",
+              "media_key": "3_2125038223726723072",
+              "start": 0,
+              "url": "https://t.co/2a4nq3rOme"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125038228772446578",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125038223726723072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 322,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/2a4nq3rOme"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2125461271399289265",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2047525562609197239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3063,
+          "following_count": 76,
+          "like_count": 5350,
+          "listed_count": 1,
+          "media_count": 47,
+          "tweet_count": 2384
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-23T05:57:34.000Z",
+        "description": "超绝低精力抽象乐子狗狗人",
+        "id": "1584061393543626752",
+        "is_identity_verified": false,
+        "location": "被子里",
+        "most_recent_tweet_id": "2125447718877413477",
+        "name": "敗犬",
+        "pinned_tweet_id": "2100467478375895309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1584061393543626752/1734435901",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1888152214830796800/L3dMIwTa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1144,
+          "following_count": 183,
+          "like_count": 39272,
+          "listed_count": 2,
+          "media_count": 944,
+          "tweet_count": 11568
+        },
+        "url": "",
+        "username": "borzoisama",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

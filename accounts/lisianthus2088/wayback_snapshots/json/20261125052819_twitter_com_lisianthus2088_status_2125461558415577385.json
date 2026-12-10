@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2125461558415577385",
+    "created_at": "2026-11-25T05:28:19.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T06:28:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125461558415577385"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wsl8297/status…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/wsl8297/status/2124857252482093118",
+          "start": 10,
+          "url": "https://t.co/bJh4MxxuG7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125461558415577385",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124857252482093118",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "终于看到正常恋爱了 https://t.co/bJh4MxxuG7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1220,
+        "media_key": "3_2124857250426830848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX0CaUoawAANMod.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2125461558415577385",
+        "created_at": "2026-11-25T05:28:19.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:28:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125461558415577385"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wsl8297/status…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/wsl8297/status/2124857252482093118",
+              "start": 10,
+              "url": "https://t.co/bJh4MxxuG7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125461558415577385",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124857252482093118",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "终于看到正常恋爱了 https://t.co/bJh4MxxuG7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124857250426830848"
+          ]
+        },
+        "author_id": "1890029305205608448",
+        "conversation_id": "2124857252482093118",
+        "created_at": "2026-11-23T13:27:01.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T14:27:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124857252482093118"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cSqhYQAC70",
+              "end": 35,
+              "expanded_url": "https://x.com/wsl8297/status/2124857252482093118/photo/1",
+              "media_key": "3_2124857250426830848",
+              "start": 12,
+              "url": "https://t.co/cSqhYQAC70"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124857252482093118",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124857250426830848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 245,
+          "impression_count": 146108,
+          "like_count": 7083,
+          "quote_count": 35,
+          "reply_count": 66,
+          "retweet_count": 261
+        },
+        "reply_settings": "everyone",
+        "text": "终于看到了正确的恋爱观 https://t.co/cSqhYQAC70"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2125461558415577385",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2047525562609197239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3063,
+          "following_count": 76,
+          "like_count": 5352,
+          "listed_count": 1,
+          "media_count": 47,
+          "tweet_count": 2385
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-13T13:24:51.000Z",
+        "description": "AI · 程序员  \n幽默 · 段子手\n坤年 · 练习生",
+        "id": "1890029305205608448",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125459744240316608",
+        "name": "Joruno",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1890029305205608448/1768743778",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1890029372645720064/E4FVs5WU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27633,
+          "following_count": 803,
+          "like_count": 30333,
+          "listed_count": 121,
+          "media_count": 7490,
+          "tweet_count": 28110
+        },
+        "url": "",
+        "username": "wsl8297",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

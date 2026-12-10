@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2124812020281454659",
+    "created_at": "2026-11-23T14:08:08.000Z",
+    "display_text_range": [
+      16,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T15:08:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124867597606977825"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1963101769736830976",
+          "start": 0,
+          "username": "kazukazudayo06"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124867597606977825",
+    "in_reply_to_user_id": "1963101769736830976",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124812020281454659",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kazukazudayo06 看起来好美味"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1450,
+        "media_key": "3_2124812016066162688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzZRVga8AA8Fkw.jpg",
+        "width": 1085
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2124812020281454659",
+        "created_at": "2026-11-23T14:08:08.000Z",
+        "display_text_range": [
+          16,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T15:08:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124867597606977825"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1963101769736830976",
+              "start": 0,
+              "username": "kazukazudayo06"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124867597606977825",
+        "in_reply_to_user_id": "1963101769736830976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124812020281454659",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kazukazudayo06 看起来好美味"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124812016066162688"
+          ]
+        },
+        "author_id": "1963101769736830976",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2124812020281454659",
+        "created_at": "2026-11-23T10:27:17.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:27:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124812020281454659"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/h65ZWWFt5U",
+              "end": 56,
+              "expanded_url": "https://x.com/kazukazudayo06/status/2124812020281454659/photo/1",
+              "media_key": "3_2124812016066162688",
+              "start": 33,
+              "url": "https://t.co/h65ZWWFt5U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124812020281454659",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124812016066162688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 760,
+          "like_count": 65,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "いま友達んちで一緒に作って！\nにんじんのハートうまくできて満足♪ https://t.co/h65ZWWFt5U"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2124867597606977825",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2047525562609197239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3059,
+          "following_count": 76,
+          "like_count": 5340,
+          "listed_count": 1,
+          "media_count": 46,
+          "tweet_count": 2368
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-03T04:49:38.000Z",
+        "description": "17 いいね脈あり おとこ\n通話は慎重です",
+        "id": "1963101769736830976",
+        "is_identity_verified": false,
+        "location": "🆓",
+        "most_recent_tweet_id": "2124835528529092856",
+        "name": "かず",
+        "pinned_tweet_id": "2089240617251737991",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1963101769736830976/1793013245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123760620025835520/wFq6eydF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5110,
+          "following_count": 298,
+          "like_count": 9827,
+          "listed_count": 7,
+          "media_count": 177,
+          "tweet_count": 3682
+        },
+        "url": "",
+        "username": "kazukazudayo06",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

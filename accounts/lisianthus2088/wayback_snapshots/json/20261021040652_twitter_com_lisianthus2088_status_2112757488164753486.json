@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112757477393768448"
+      ]
+    },
+    "author_id": "1992095465559715840",
+    "conversation_id": "2112757488164753486",
+    "created_at": "2026-10-21T04:06:52.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T05:06:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112757488164753486"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/IxPZjaRLxa",
+          "end": 27,
+          "expanded_url": "https://x.com/lisianthus2088/status/2112757488164753486/photo/1",
+          "media_key": "3_2112757477393768448",
+          "start": 4,
+          "url": "https://t.co/IxPZjaRLxa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112757488164753486",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112757477393768448"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我状态 https://t.co/IxPZjaRLxa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1154,
+        "media_key": "3_2112757477393768448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVIFu1ibIAAkQe_.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112757477393768448"
+          ]
+        },
+        "author_id": "1992095465559715840",
+        "conversation_id": "2112757488164753486",
+        "created_at": "2026-10-21T04:06:52.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T05:06:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112757488164753486"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IxPZjaRLxa",
+              "end": 27,
+              "expanded_url": "https://x.com/lisianthus2088/status/2112757488164753486/photo/1",
+              "media_key": "3_2112757477393768448",
+              "start": 4,
+              "url": "https://t.co/IxPZjaRLxa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112757488164753486",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112757477393768448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我状态 https://t.co/IxPZjaRLxa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "谢谢你听我的絮絮叨叨   没在就是梯子掉了  不定时锁推",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2112757488164753486",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2094350895496745137",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3073,
+          "following_count": 78,
+          "like_count": 5267,
+          "listed_count": 1,
+          "media_count": 47,
+          "tweet_count": 2310
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

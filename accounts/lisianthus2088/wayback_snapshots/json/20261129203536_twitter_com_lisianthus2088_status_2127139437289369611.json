@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126789116662591488"
+      ],
+      "media_source_tweet_id": [
+        "2126789170043486711"
+      ]
+    },
+    "author_id": "1992095465559715840",
+    "conversation_id": "2127139437289369611",
+    "created_at": "2026-11-29T20:35:36.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T21:35:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127139437289369611"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2068725005412683776",
+          "start": 3,
+          "username": "Cozypetsoo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mqIdJTyFT7",
+          "end": 44,
+          "expanded_url": "https://x.com/Cozypetsoo/status/2126789170043486711/video/1",
+          "media_key": "13_2126789116662591488",
+          "start": 21,
+          "url": "https://t.co/mqIdJTyFT7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127139437289369611",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2126789116662591488"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 251
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126789170043486711",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Cozypetsoo: かわいい https://t.co/mqIdJTyFT7"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12966,
+        "height": 1280,
+        "media_key": "13_2126789116662591488",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126789116662591488/img/9lmhsdGPQwycTK-H.jpg",
+        "public_metrics": {
+          "view_count": 5770
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126789116662591488/vid/avc1/320x568/wfw93xQZi6bFY-FA.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126789116662591488/vid/avc1/480x852/eKInzFxnxTIxykoB.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126789116662591488/vid/avc1/720x1280/CPwwNHMOIT3DXcWA.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126789116662591488/pl/3lQnjOguSkuvG66m.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126789116662591488"
+          ],
+          "media_source_tweet_id": [
+            "2126789170043486711"
+          ]
+        },
+        "author_id": "1992095465559715840",
+        "conversation_id": "2127139437289369611",
+        "created_at": "2026-11-29T20:35:36.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T21:35:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127139437289369611"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2068725005412683776",
+              "start": 3,
+              "username": "Cozypetsoo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mqIdJTyFT7",
+              "end": 44,
+              "expanded_url": "https://x.com/Cozypetsoo/status/2126789170043486711/video/1",
+              "media_key": "13_2126789116662591488",
+              "start": 21,
+              "url": "https://t.co/mqIdJTyFT7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127139437289369611",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2126789116662591488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 251
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126789170043486711",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Cozypetsoo: かわいい https://t.co/mqIdJTyFT7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126789116662591488"
+          ]
+        },
+        "author_id": "2068725005412683776",
+        "conversation_id": "2126789170043486711",
+        "created_at": "2026-11-28T21:23:46.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T22:23:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126789170043486711"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mqIdJTyFT7",
+              "end": 28,
+              "expanded_url": "https://x.com/Cozypetsoo/status/2126789170043486711/video/1",
+              "media_key": "13_2126789116662591488",
+              "start": 5,
+              "url": "https://t.co/mqIdJTyFT7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126789170043486711",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2126789116662591488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 138,
+          "impression_count": 22804,
+          "like_count": 2282,
+          "quote_count": 11,
+          "reply_count": 5,
+          "retweet_count": 251
+        },
+        "reply_settings": "everyone",
+        "text": "かわいい https://t.co/mqIdJTyFT7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2127139437289369611",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2047525562609197239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3060,
+          "following_count": 78,
+          "like_count": 5437,
+          "listed_count": 2,
+          "media_count": 48,
+          "tweet_count": 2419
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-21T15:59:58.000Z",
+        "description": "Funny animals 🐾",
+        "id": "2068725005412683776",
+        "is_identity_verified": false,
+        "location": "Paris, France",
+        "most_recent_tweet_id": "2127090196134994186",
+        "name": "petso",
+        "pinned_tweet_id": "2124523588619325476",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068725005412683776/1782770988",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071716618875351040/37Utdlgo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2789,
+          "following_count": 0,
+          "like_count": 2361,
+          "listed_count": 13,
+          "media_count": 2390,
+          "tweet_count": 2598
+        },
+        "url": "",
+        "username": "Cozypetsoo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

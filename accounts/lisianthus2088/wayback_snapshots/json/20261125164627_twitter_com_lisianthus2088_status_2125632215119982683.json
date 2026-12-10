@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2125394253648101640",
+    "created_at": "2026-11-25T16:46:27.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T17:46:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125632215119982683"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2065049001528025088",
+          "start": 0,
+          "username": "ovocutey"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125632215119982683",
+    "in_reply_to_user_id": "2065049001528025088",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125394253648101640",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ovocutey 大师我悟了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2125394253648101640",
+        "created_at": "2026-11-25T16:46:27.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T17:46:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125632215119982683"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2065049001528025088",
+              "start": 0,
+              "username": "ovocutey"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125632215119982683",
+        "in_reply_to_user_id": "2065049001528025088",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125394253648101640",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ovocutey 大师我悟了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065049001528025088",
+        "conversation_id": "2125394253648101640",
+        "created_at": "2026-11-25T01:00:52.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T02:00:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125394253648101640"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125394253648101640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 23622,
+          "like_count": 476,
+          "quote_count": 4,
+          "reply_count": 34,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "看好了，我只教一遍\n把自己资料改成外地的，然后找个本地的男孩子谈恋爱，聊得差不多了就说要坐飞机去找他。\n现在我坐了八次飞机，一毛钱都没花。\n他都感动哭了，说要我留下来，\n还要帮我买房，\n不想再让我飞来飞去了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2125632215119982683",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2047525562609197239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3065,
+          "following_count": 76,
+          "like_count": 5387,
+          "listed_count": 1,
+          "media_count": 50,
+          "tweet_count": 2403
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-11T12:31:14.000Z",
+        "description": "奶家萌妹 奶龙是我老公（热恋中💕）\n日常分享/碎碎念/段子手   蓝v卢关💍\n谢谢你的关注和喜欢 ♡\n恶意举报我的人这辈子不能发财💢\n祝你天天开心心想事成呀！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ovocutey/pop",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ovocutey/pop",
+                "start": 0,
+                "url": "https://t.co/BGRh4lGIzb"
+              }
+            ]
+          }
+        },
+        "id": "2065049001528025088",
+        "is_identity_verified": false,
+        "location": "奶蛙帝国",
+        "most_recent_tweet_id": "2125585889174991039",
+        "name": "优乐美",
+        "pinned_tweet_id": "2124750829844681124",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065049001528025088/1789467388",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119727993618829312/SPvWGaw2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4703,
+          "following_count": 1463,
+          "like_count": 12239,
+          "listed_count": 3,
+          "media_count": 1461,
+          "tweet_count": 8553
+        },
+        "url": "https://t.co/BGRh4lGIzb",
+        "username": "ovocutey",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

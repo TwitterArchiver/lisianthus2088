@@ -1,0 +1,438 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2125261997843337216"
+      ],
+      "media_source_tweet_id": [
+        "2125295887605710891"
+      ]
+    },
+    "author_id": "1992095465559715840",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for all fields of study, e.g., futurology, microbiology ",
+          "id": "164",
+          "name": "Fields of study"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      }
+    ],
+    "conversation_id": "2125589272606761098",
+    "created_at": "2026-11-25T13:55:48.000Z",
+    "display_text_range": [
+      0,
+      109
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T14:55:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125589272606761098"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1683873561805484032",
+          "start": 3,
+          "username": "talhademirokkk"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jTPlCTLg1x",
+          "end": 109,
+          "expanded_url": "https://x.com/talhademirokkk/status/2125295887605710891/video/1",
+          "media_key": "13_2125261997843337216",
+          "start": 86,
+          "url": "https://t.co/jTPlCTLg1x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125589272606761098",
+    "lang": "tr",
+    "media_metadata": [
+      {
+        "media_key": "13_2125261997843337216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 179
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125295887605710891",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @talhademirokkk: Psikolog: “Her şeye bağlanma.”\n\nBen: Bulduğum bir dal parçasıyla. https://t.co/jTPlCTLg1x"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15812,
+        "height": 1080,
+        "media_key": "13_2125261997843337216",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125261997843337216/img/jZ5VDdN-oj7OC8vi.jpg",
+        "public_metrics": {
+          "view_count": 12209
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125261997843337216/vid/avc1/960x720/4dzqS4seZ6xQcuE0.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125261997843337216/pl/RJWIVUMnmMmwR2VZ.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125261997843337216/vid/avc1/360x270/ox8FtdhLYM_D_g1k.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125261997843337216/vid/avc1/1440x1080/6K9ChGirr2t9unct.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125261997843337216/vid/avc1/480x360/dyhlgI7e7R8D7g7z.mp4"
+          }
+        ],
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125261997843337216"
+          ],
+          "media_source_tweet_id": [
+            "2125295887605710891"
+          ]
+        },
+        "author_id": "1992095465559715840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          }
+        ],
+        "conversation_id": "2125589272606761098",
+        "created_at": "2026-11-25T13:55:48.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:55:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125589272606761098"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1683873561805484032",
+              "start": 3,
+              "username": "talhademirokkk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jTPlCTLg1x",
+              "end": 109,
+              "expanded_url": "https://x.com/talhademirokkk/status/2125295887605710891/video/1",
+              "media_key": "13_2125261997843337216",
+              "start": 86,
+              "url": "https://t.co/jTPlCTLg1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125589272606761098",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "13_2125261997843337216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 179
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125295887605710891",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @talhademirokkk: Psikolog: “Her şeye bağlanma.”\n\nBen: Bulduğum bir dal parçasıyla. https://t.co/jTPlCTLg1x"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125261997843337216"
+          ]
+        },
+        "author_id": "1683873561805484032",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          }
+        ],
+        "conversation_id": "2125295887605710891",
+        "created_at": "2026-11-24T18:30:00.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T19:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125295887605710891"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jTPlCTLg1x",
+              "end": 89,
+              "expanded_url": "https://x.com/talhademirokkk/status/2125295887605710891/video/1",
+              "media_key": "13_2125261997843337216",
+              "start": 66,
+              "url": "https://t.co/jTPlCTLg1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125295887605710891",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "13_2125261997843337216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 121,
+          "impression_count": 31132,
+          "like_count": 1793,
+          "quote_count": 15,
+          "reply_count": 13,
+          "retweet_count": 179
+        },
+        "reply_settings": "everyone",
+        "text": "Psikolog: “Her şeye bağlanma.”\n\nBen: Bulduğum bir dal parçasıyla. https://t.co/jTPlCTLg1x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2125589272606761098",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2047525562609197239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3065,
+          "following_count": 76,
+          "like_count": 5380,
+          "listed_count": 1,
+          "media_count": 49,
+          "tweet_count": 2400
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-25T16:15:36.000Z",
+        "description": "Son Yaz - Sevdiğim",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/talhademirokk",
+                "end": 23,
+                "expanded_url": "http://instagram.com/talhademirokk",
+                "start": 0,
+                "url": "https://t.co/TUQ7jyEMOx"
+              }
+            ]
+          }
+        },
+        "id": "1683873561805484032",
+        "is_identity_verified": false,
+        "location": "İstanbul",
+        "most_recent_tweet_id": "2125567804124303556",
+        "name": "Muhammed Talha",
+        "pinned_tweet_id": "2072689249053278624",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1683873561805484032/1708123871",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1976178926377398272/8htDojZK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19678,
+          "following_count": 14892,
+          "like_count": 804046,
+          "listed_count": 2,
+          "media_count": 1756,
+          "tweet_count": 12690
+        },
+        "url": "https://t.co/TUQ7jyEMOx",
+        "username": "talhademirokkk",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
