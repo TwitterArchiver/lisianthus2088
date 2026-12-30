@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131958448699199488"
+      ],
+      "media_source_tweet_id": [
+        "2131958456143990835"
+      ]
+    },
+    "author_id": "1992095465559715840",
+    "conversation_id": "2132420379494760852",
+    "created_at": "2026-12-14T10:20:11.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T11:20:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132420379494760852"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1824369572558016516",
+          "start": 3,
+          "username": "sama_ybp"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TlbqeO5hcK",
+          "end": 48,
+          "expanded_url": "https://x.com/sama_ybp/status/2131958456143990835/photo/1",
+          "media_key": "3_2131958448699199488",
+          "start": 25,
+          "url": "https://t.co/TlbqeO5hcK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132420379494760852",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131958448699199488"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 39
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131958456143990835",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sama_ybp: 真正的面向对象编程。 https://t.co/TlbqeO5hcK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 725,
+        "media_key": "3_2131958448699199488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZY86dqb0AATu5S.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131958448699199488"
+          ],
+          "media_source_tweet_id": [
+            "2131958456143990835"
+          ]
+        },
+        "author_id": "1992095465559715840",
+        "conversation_id": "2132420379494760852",
+        "created_at": "2026-12-14T10:20:11.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T11:20:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132420379494760852"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1824369572558016516",
+              "start": 3,
+              "username": "sama_ybp"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TlbqeO5hcK",
+              "end": 48,
+              "expanded_url": "https://x.com/sama_ybp/status/2131958456143990835/photo/1",
+              "media_key": "3_2131958448699199488",
+              "start": 25,
+              "url": "https://t.co/TlbqeO5hcK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132420379494760852",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131958448699199488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 39
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131958456143990835",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sama_ybp: 真正的面向对象编程。 https://t.co/TlbqeO5hcK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131958448699199488"
+          ]
+        },
+        "author_id": "1824369572558016516",
+        "conversation_id": "2131958456143990835",
+        "created_at": "2026-12-13T03:44:40.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T04:44:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131958456143990835"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TlbqeO5hcK",
+              "end": 34,
+              "expanded_url": "https://x.com/sama_ybp/status/2131958456143990835/photo/1",
+              "media_key": "3_2131958448699199488",
+              "start": 11,
+              "url": "https://t.co/TlbqeO5hcK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131958456143990835",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131958448699199488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 63,
+          "impression_count": 51295,
+          "like_count": 1472,
+          "quote_count": 1,
+          "reply_count": 36,
+          "retweet_count": 39
+        },
+        "reply_settings": "everyone",
+        "text": "真正的面向对象编程。 https://t.co/TlbqeO5hcK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2132420379494760852",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2038967242029965473",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3054,
+          "following_count": 85,
+          "like_count": 5571,
+          "listed_count": 1,
+          "media_count": 49,
+          "tweet_count": 2472
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-16T08:56:36.000Z",
+        "description": "制作并分享有趣的meme❤️\n如果有侵权冒犯私信我删除😔",
+        "id": "1824369572558016516",
+        "is_identity_verified": false,
+        "location": "月球背面",
+        "most_recent_tweet_id": "2132414820100296893",
+        "name": "Alice",
+        "pinned_tweet_id": "2127928359544070277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824369572558016516/1793363635",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103866108075974656/vMXdZbjy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5087,
+          "following_count": 1890,
+          "like_count": 15413,
+          "listed_count": 3,
+          "media_count": 1768,
+          "tweet_count": 11548
+        },
+        "url": "",
+        "username": "sama_ybp",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

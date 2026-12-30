@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129748342028865536"
+      ],
+      "media_source_tweet_id": [
+        "2129853921262764458"
+      ]
+    },
+    "author_id": "1992095465559715840",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2130190964539199880",
+    "created_at": "2026-12-08T06:41:17.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T07:41:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130190964539199880"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1979323614207053826",
+          "start": 3,
+          "username": "ojlns190917"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2c4VrTkrkj",
+          "end": 53,
+          "expanded_url": "https://x.com/ojlns190917/status/2129853921262764458/photo/1",
+          "media_key": "3_2129748342028865536",
+          "start": 30,
+          "url": "https://t.co/2c4VrTkrkj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130190964539199880",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129748342028865536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129853921262764458",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ojlns190917: 还是claude不够努力 https://t.co/2c4VrTkrkj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2129748342028865536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY5i1UubkAANV3w.jpg",
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129748342028865536"
+          ],
+          "media_source_tweet_id": [
+            "2129853921262764458"
+          ]
+        },
+        "author_id": "1992095465559715840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2130190964539199880",
+        "created_at": "2026-12-08T06:41:17.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T07:41:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130190964539199880"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1979323614207053826",
+              "start": 3,
+              "username": "ojlns190917"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2c4VrTkrkj",
+              "end": 53,
+              "expanded_url": "https://x.com/ojlns190917/status/2129853921262764458/photo/1",
+              "media_key": "3_2129748342028865536",
+              "start": 30,
+              "url": "https://t.co/2c4VrTkrkj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130190964539199880",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129748342028865536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129853921262764458",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ojlns190917: 还是claude不够努力 https://t.co/2c4VrTkrkj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129748342028865536"
+          ]
+        },
+        "author_id": "1979323614207053826",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129853921262764458",
+        "created_at": "2026-12-07T08:22:00.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T09:22:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129853921262764458"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2c4VrTkrkj",
+              "end": 36,
+              "expanded_url": "https://x.com/ojlns190917/status/2129853921262764458/photo/1",
+              "media_key": "3_2129748342028865536",
+              "start": 13,
+              "url": "https://t.co/2c4VrTkrkj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129853921262764458",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129748342028865536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 31491,
+          "like_count": 1054,
+          "quote_count": 0,
+          "reply_count": 18,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "还是claude不够努力 https://t.co/2c4VrTkrkj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2130190964539199880",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2038967242029965473",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3053,
+          "following_count": 81,
+          "like_count": 5481,
+          "listed_count": 1,
+          "media_count": 49,
+          "tweet_count": 2439
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-17T23:08:38.000Z",
+        "description": "🤡数据分析师 | AI训练师 | 大厂内容运营 | 浅学AI | wbe3行业贡献者",
+        "id": "1979323614207053826",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130186157711569310",
+        "name": "Iris",
+        "pinned_tweet_id": "2108904361560785195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1979323614207053826/1791446853",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106742365792911360/eUz0-VNi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5355,
+          "following_count": 5331,
+          "like_count": 395,
+          "listed_count": 0,
+          "media_count": 839,
+          "tweet_count": 5217
+        },
+        "url": "",
+        "username": "ojlns190917",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

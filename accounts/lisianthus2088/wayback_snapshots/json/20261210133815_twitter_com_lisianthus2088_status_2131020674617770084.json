@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992095465559715840",
+    "conversation_id": "2131020674617770084",
+    "created_at": "2026-12-10T13:38:15.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T14:38:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131020674617770084"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1996771822919208960",
+          "start": 3,
+          "username": "Switch94NB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131020674617770084",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 42
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130674706005258415",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Switch94NB: 只需要dirty talk的性爱大概只是性压抑了，但需要sweet talk的多半是爱压抑"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992095465559715840",
+        "conversation_id": "2131020674617770084",
+        "created_at": "2026-12-10T13:38:15.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T14:38:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131020674617770084"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1996771822919208960",
+              "start": 3,
+              "username": "Switch94NB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131020674617770084",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 42
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130674706005258415",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Switch94NB: 只需要dirty talk的性爱大概只是性压抑了，但需要sweet talk的多半是爱压抑"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1996771822919208960",
+        "conversation_id": "2130674706005258415",
+        "created_at": "2026-12-09T14:43:30.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T15:43:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130674706005258415"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130674706005258415",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 36919,
+          "like_count": 679,
+          "quote_count": 13,
+          "reply_count": 35,
+          "retweet_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "只需要dirty talk的性爱大概只是性压抑了，但需要sweet talk的多半是爱压抑"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2131020674617770084",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2038967242029965473",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3059,
+          "following_count": 81,
+          "like_count": 5528,
+          "listed_count": 1,
+          "media_count": 49,
+          "tweet_count": 2454
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-05T02:41:48.000Z",
+        "description": "",
+        "id": "1996771822919208960",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130768820285632645",
+        "name": "狗狗眼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1996771822919208960/1796813624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2055204968270041088/-MZuESRQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2169,
+          "following_count": 622,
+          "like_count": 15942,
+          "listed_count": 8,
+          "media_count": 22,
+          "tweet_count": 244
+        },
+        "url": "",
+        "username": "Switch94NB",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2133207204555624449"
+      ],
+      "media_source_tweet_id": [
+        "2133207242224627804"
+      ]
+    },
+    "author_id": "1992095465559715840",
+    "conversation_id": "2133891812649828424",
+    "created_at": "2026-12-18T11:47:08.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T12:47:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133891812649828424"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1335261868223590401",
+          "start": 3,
+          "username": "yerayherr"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/kZbJkuajyr",
+          "end": 111,
+          "expanded_url": "https://x.com/yerayherr/status/2133207242224627804/video/1",
+          "media_key": "13_2133207204555624449",
+          "start": 88,
+          "url": "https://t.co/kZbJkuajyr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133891812649828424",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2133207204555624449"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 34754
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133207242224627804",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yerayherr: cuando alguien dice que se quedó embarazada sin querer me lo imagino así https://t.co/kZbJkuajyr"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 25240,
+        "height": 688,
+        "media_key": "13_2133207204555624449",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133207204555624449/img/7JzjKpq2Xx4VVwnw.jpg",
+        "public_metrics": {
+          "view_count": 1804040
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133207204555624449/vid/avc1/502x270/NG5qXzbglfYIpC1x.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133207204555624449/vid/avc1/668x360/0Dt0sEI6aM78a7Xi.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133207204555624449/vid/avc1/1280x688/H-TF0pqIw5pU487k.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133207204555624449/pl/TB2RwU_R8xWAMUIk.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133207204555624449"
+          ],
+          "media_source_tweet_id": [
+            "2133207242224627804"
+          ]
+        },
+        "author_id": "1992095465559715840",
+        "conversation_id": "2133891812649828424",
+        "created_at": "2026-12-18T11:47:08.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T12:47:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133891812649828424"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1335261868223590401",
+              "start": 3,
+              "username": "yerayherr"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/kZbJkuajyr",
+              "end": 111,
+              "expanded_url": "https://x.com/yerayherr/status/2133207242224627804/video/1",
+              "media_key": "13_2133207204555624449",
+              "start": 88,
+              "url": "https://t.co/kZbJkuajyr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133891812649828424",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2133207204555624449"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 34754
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133207242224627804",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yerayherr: cuando alguien dice que se quedó embarazada sin querer me lo imagino así https://t.co/kZbJkuajyr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133207204555624449"
+          ]
+        },
+        "author_id": "1335261868223590401",
+        "conversation_id": "2133207242224627804",
+        "created_at": "2026-12-16T14:26:54.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T15:26:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133207242224627804"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kZbJkuajyr",
+              "end": 96,
+              "expanded_url": "https://x.com/yerayherr/status/2133207242224627804/video/1",
+              "media_key": "13_2133207204555624449",
+              "start": 73,
+              "url": "https://t.co/kZbJkuajyr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133207242224627804",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2133207204555624449"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17724,
+          "impression_count": 3486454,
+          "like_count": 259449,
+          "quote_count": 685,
+          "reply_count": 389,
+          "retweet_count": 34754
+        },
+        "reply_settings": "everyone",
+        "text": "cuando alguien dice que se quedó embarazada sin querer me lo imagino así https://t.co/kZbJkuajyr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2133891812649828424",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2038967242029965473",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3046,
+          "following_count": 86,
+          "like_count": 5620,
+          "listed_count": 1,
+          "media_count": 49,
+          "tweet_count": 2483
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-05T16:37:01.000Z",
+        "description": "tuiteó todo | meta 20k | promo y colab dm",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/yerayherrr",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/yerayherrr",
+                "start": 0,
+                "url": "https://t.co/4Si3RJ8Dy2"
+              }
+            ]
+          }
+        },
+        "id": "1335261868223590401",
+        "is_identity_verified": false,
+        "location": "🇮🇨",
+        "most_recent_tweet_id": "2133724331876204578",
+        "name": "ًyeray•♡",
+        "pinned_tweet_id": "1574028456584790020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1335261868223590401/1707514076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1756067110114009088/t6G_H_hk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14796,
+          "following_count": 143,
+          "like_count": 131939,
+          "listed_count": 50,
+          "media_count": 1644,
+          "tweet_count": 39209
+        },
+        "url": "https://t.co/4Si3RJ8Dy2",
+        "username": "yerayherr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

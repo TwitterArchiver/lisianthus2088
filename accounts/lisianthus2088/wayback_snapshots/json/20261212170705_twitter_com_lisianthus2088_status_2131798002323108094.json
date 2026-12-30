@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_2131496257642229760"
+      ],
+      "media_source_tweet_id": [
+        "2131496268211827105"
+      ]
+    },
+    "author_id": "1992095465559715840",
+    "conversation_id": "2131798002323108094",
+    "created_at": "2026-12-12T17:07:05.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T18:07:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131798002323108094"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2101055913675132929",
+          "start": 3,
+          "username": "AhazeiAI"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WpSloJCKjQ",
+          "end": 55,
+          "expanded_url": "https://x.com/AhazeiAI/status/2131496268211827105/video/1",
+          "media_key": "7_2131496257642229760",
+          "start": 32,
+          "url": "https://t.co/WpSloJCKjQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131798002323108094",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "7_2131496257642229760"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131496268211827105",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AhazeiAI: （🐈‍⬛）最容易混淆本体分身的一集 https://t.co/WpSloJCKjQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6800,
+        "height": 854,
+        "media_key": "7_2131496257642229760",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2131496257642229760/pu/img/5ytTVCmx7q98dsu0.jpg",
+        "public_metrics": {
+          "view_count": 1142
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2131496257642229760/pu/vid/avc1/320x478/-alhtHu2JJKLZqck.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2131496257642229760/pu/vid/avc1/480x718/AxkusADjF-lm5OfS.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2131496257642229760/pu/vid/avc1/570x854/o5bN2LDfX0Pd7JhA.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2131496257642229760/pu/pl/RCRp8fd_wyowTtyn.m3u8?tag=12"
+          }
+        ],
+        "width": 570
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2131496257642229760"
+          ],
+          "media_source_tweet_id": [
+            "2131496268211827105"
+          ]
+        },
+        "author_id": "1992095465559715840",
+        "conversation_id": "2131798002323108094",
+        "created_at": "2026-12-12T17:07:05.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T18:07:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131798002323108094"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2101055913675132929",
+              "start": 3,
+              "username": "AhazeiAI"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WpSloJCKjQ",
+              "end": 55,
+              "expanded_url": "https://x.com/AhazeiAI/status/2131496268211827105/video/1",
+              "media_key": "7_2131496257642229760",
+              "start": 32,
+              "url": "https://t.co/WpSloJCKjQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131798002323108094",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "7_2131496257642229760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131496268211827105",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AhazeiAI: （🐈‍⬛）最容易混淆本体分身的一集 https://t.co/WpSloJCKjQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2131496257642229760"
+          ]
+        },
+        "author_id": "2101055913675132929",
+        "conversation_id": "2131496268211827105",
+        "created_at": "2026-12-11T21:08:06.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T22:08:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131496268211827105"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WpSloJCKjQ",
+              "end": 41,
+              "expanded_url": "https://x.com/AhazeiAI/status/2131496268211827105/video/1",
+              "media_key": "7_2131496257642229760",
+              "start": 18,
+              "url": "https://t.co/WpSloJCKjQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131496268211827105",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "7_2131496257642229760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 3903,
+          "like_count": 114,
+          "quote_count": 7,
+          "reply_count": 3,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "（🐈‍⬛）最容易混淆本体分身的一集 https://t.co/WpSloJCKjQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T04:59:24.000Z",
+        "description": "不定时失踪，可以找我玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lilili31966",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lilili31966",
+                "start": 0,
+                "url": "https://t.co/7HxnVsVGdy"
+              }
+            ]
+          }
+        },
+        "id": "1992095465559715840",
+        "is_identity_verified": false,
+        "location": "≤0m",
+        "most_recent_tweet_id": "2131798002323108094",
+        "name": "莉莉莉",
+        "pinned_tweet_id": "2038967242029965473",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992095465559715840/1775797426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042468835106963457/APxGrtJN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3055,
+          "following_count": 83,
+          "like_count": 5554,
+          "listed_count": 1,
+          "media_count": 49,
+          "tweet_count": 2459
+        },
+        "url": "https://t.co/7HxnVsVGdy",
+        "username": "lisianthus2088",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-18T21:10:16.000Z",
+        "description": "灰原哀单推人",
+        "id": "2101055913675132929",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131794230863347759",
+        "name": "Ahazei",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2101055913675132929/1791056550",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124279399436660736/CRdd8LS1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4985,
+          "following_count": 5062,
+          "like_count": 1897,
+          "listed_count": 2,
+          "media_count": 506,
+          "tweet_count": 1542
+        },
+        "url": "",
+        "username": "AhazeiAI",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
